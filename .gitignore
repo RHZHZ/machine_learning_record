@@ -1,0 +1,6 @@
+/.idea
+*.zip
+/1.手写knn/archive
+.venv/
+__pycache__/
+1.手写knn/KU-HAR_v1.0_frequency_features.csv
